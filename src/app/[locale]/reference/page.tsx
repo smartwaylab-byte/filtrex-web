@@ -71,6 +71,7 @@ const references: Reference[] = [
   { name: 'ZERNOFF BEVERAGES SRL', url: 'https://www.zernoff.vodka/', country: 'MD', category: 'Lihoviny', logo: '/logos/zernoff.png' },
   { name: 'The Oil Barn', url: 'https://www.facebook.com/theoilbarnmt', country: 'US', category: 'Rostlinné oleje' },
   { name: 'Sillehof', url: 'https://sillehof.com/', country: 'AT', category: 'Rostlinné oleje', logo: '/logos/sillehof.png' },
+  { name: 'Oilpressparts GmbH & Co. KG', url: 'https://www.oilpressparts.com', country: 'DE', category: 'Výrobce lisů olejnin', logo: '/logos/oilpressparts.jpg' },
 ]
 
 const countryLabel: Record<string, string> = {
@@ -84,6 +85,7 @@ const countryLabel: Record<string, string> = {
   MD: 'Moldavsko',
   US: 'USA',
   AT: 'Rakousko',
+  DE: 'Německo',
 }
 
 const countryFlagUrl: Record<string, string> = {
@@ -97,6 +99,7 @@ const countryFlagUrl: Record<string, string> = {
   MD: 'https://flagcdn.com/32x24/md.png',
   US: 'https://flagcdn.com/32x24/us.png',
   AT: 'https://flagcdn.com/32x24/at.png',
+  DE: 'https://flagcdn.com/32x24/de.png',
 }
 
 const byCountry = references.reduce<Record<string, typeof references>>((acc, ref) => {

@@ -61,7 +61,7 @@ export default function Hero() {
             {[
               { value: '30+', label: t('stat_experience') },
               { value: '33', label: t('stat_customers') },
-              { value: '10', label: t('stat_countries') },
+              { value: '11', label: t('stat_countries') },
               { value: '#1', label: t('stat_nano') },
             ].map((stat) => (
               <div key={stat.label} className="border-l-2 border-brand pl-4">
