@@ -60,7 +60,7 @@ export default function Hero() {
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 pt-2 border-t border-gray-100">
             {[
               { value: '30+', label: t('stat_experience') },
-              { value: '33', label: t('stat_customers') },
+              { value: '40', label: t('stat_customers') },
               { value: '11', label: t('stat_countries') },
               { value: '#1', label: t('stat_nano') },
             ].map((stat) => (
